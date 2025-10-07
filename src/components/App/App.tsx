@@ -2,7 +2,7 @@ import { useState } from "react";
 import CafeInfo from "../CafeInfo/CafeInfo";
 import css from "./App.module.css";
 import { type VoteType, type Votes } from "../../types/votes";
-import VotesOptions from "../VotesOptions/VotesOptions";
+import VoteOptions from "../VoteOptions/VoteOptions";
 import VoteStats from "../VoteStats/VoteStats";
 import Notification from "../Notification/Notification";
 
@@ -33,7 +33,7 @@ function App() {
   return (
     <div className={css.app}>
       <CafeInfo />
-      <VotesOptions
+      <VoteOptions
         onVote={handleVote}
         onReset={resetVotes}
         canReset={totalVotes > 0}

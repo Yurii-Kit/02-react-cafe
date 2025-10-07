@@ -1,4 +1,4 @@
-import css from "./VotesOptions.module.css";
+import css from "./VoteOptions.module.css";
 import { type VoteType } from "../../types/votes";
 
 interface VoteOptionsProps {
@@ -7,7 +7,7 @@ interface VoteOptionsProps {
   canReset: boolean;
 }
 
-export default function VotesOptions({
+export default function VoteOptions({
   onVote,
   onReset,
   canReset,
